@@ -12,122 +12,71 @@
 
 <br>
 
+An independent cooperative psychological horror game based in South Wales, United Kingdom.
+
+Combining paranormal investigation, environmental storytelling and ritual-based gameplay to deliver an authentic and immersive horror experience.
+
+<br><br>
+
 <sub>INTERNATIONAL DEVELOPMENT NETWORK</sub>
 
 <br><br>
 
-<table align="center">
-<tr>
-<td align="center" width="85">
 <img src="https://flagcdn.com/w80/gb.png" width="48" height="30" alt="United Kingdom">
-<br>
-<code>UK</code>
-</td>
-<td align="center" width="85">
 <img src="https://flagcdn.com/w80/pl.png" width="48" height="30" alt="Poland">
-<br>
-<code>PL</code>
-</td>
-<td align="center" width="85">
 <img src="https://flagcdn.com/w80/de.png" width="48" height="30" alt="Germany">
-<br>
-<code>DE</code>
-</td>
-<td align="center" width="85">
 <img src="https://flagcdn.com/w80/bd.png" width="48" height="30" alt="Bangladesh">
+
 <br>
-<code>BD</code>
-</td>
-</tr>
-</table>
+
+<img src="https://img.shields.io/badge/UK-25282D?style=flat-square" width="48" alt="UK">
+<img src="https://img.shields.io/badge/PL-25282D?style=flat-square" width="48" alt="PL">
+<img src="https://img.shields.io/badge/DE-25282D?style=flat-square" width="48" alt="DE">
+<img src="https://img.shields.io/badge/BD-25282D?style=flat-square" width="48" alt="BD">
+
+<br><br>
 
 <sub>FOUR NATIONS · ONE SHARED VISION</sub>
+
+<br>
+
+Bringing together developers and creative contributors from the United Kingdom, Poland, Germany and Bangladesh.
+
+**British in origin. Global in collaboration.**
 
 </div>
 
 <br>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+## Creative Vision
 
-![Identity](https://img.shields.io/badge/01-OUR_IDENTITY-343C49?style=flat-square)
+<sub>AUTHENTIC WORLDS · ATMOSPHERIC HORROR · MEANINGFUL GAMEPLAY</sub>
 
-### British roots. Global ambition.
+<br><br>
 
-Unlicensed Exorcists is an independent cooperative psychological horror game based in South Wales, United Kingdom.
+![Environment](https://img.shields.io/badge/01-AUTHENTIC_ENVIRONMENTS-535B66?style=for-the-badge)
 
-Combining paranormal investigation, environmental storytelling and ritual-based gameplay to deliver an authentic and immersive horror experience.
-
-</td>
-<td width="50%" valign="top">
-
-![Team](https://img.shields.io/badge/02-OUR_TEAM-343C49?style=flat-square)
-
-### Development without borders.
-
-An international network of developers and creative contributors from the United Kingdom, Poland, Germany and Bangladesh.
-
-United by a shared creative and technical vision.
-
-</td>
-</tr>
-</table>
+Believable spaces, detailed architecture and immersive environmental storytelling. An emphasis on realism, authenticity and attention to detail.
 
 <br>
 
-## Creative Vision
+![Atmosphere](https://img.shields.io/badge/02-PSYCHOLOGICAL_HORROR-783C40?style=for-the-badge)
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+Building tension through sound, lighting, isolation and uncertainty. An atmospheric approach to fear rather than a reliance on jump scares.
 
-![Environment](https://img.shields.io/badge/01-ENVIRONMENT-535B66?style=flat-square)
+<br>
 
-### Authentic environments
-
-Believable spaces, detailed architecture and immersive environmental storytelling.
-
-An emphasis on realism, authenticity and attention to detail.
-
-</td>
-<td width="50%" valign="top">
-
-![Atmosphere](https://img.shields.io/badge/02-ATMOSPHERE-783C40?style=flat-square)
-
-### Psychological horror
-
-Building tension through sound, lighting, isolation and uncertainty.
-
-An atmospheric approach to fear rather than a reliance on jump scares.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-![Gameplay](https://img.shields.io/badge/03-GAMEPLAY-535B66?style=flat-square)
-
-### Cooperative experiences
+![Gameplay](https://img.shields.io/badge/03-COOPERATIVE_GAMEPLAY-535B66?style=for-the-badge)
 
 Meaningful teamwork, paranormal investigations and ritual-based gameplay.
 
-Investigate. Understand. Confront.
+*Investigate. Understand. Confront.*
 
-</td>
-<td width="50%" valign="top">
+<br>
 
-![Technology](https://img.shields.io/badge/04-TECHNOLOGY-343C49?style=flat-square)
+![Technology](https://img.shields.io/badge/04-PURPOSE_BUILT_TECHNOLOGY-343C49?style=for-the-badge)
 
-### Purpose-built technology
-
-Custom development tools, efficient workflows and scalable game systems.
-
-Designed to support creative freedom and independent development.
-
-</td>
-</tr>
-</table>
+Custom development tools, efficient workflows and scalable game systems designed to support creative freedom and independent development.
 
 <br>
 
@@ -140,32 +89,23 @@ Designed to support creative freedom and independent development.
 ![Blueprints](https://img.shields.io/badge/BLUEPRINTS-344B63?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/GITHUB-25282D?style=for-the-badge&logo=github&logoColor=white)
 
+<br><br>
+
+![Status](https://img.shields.io/badge/DEVELOPMENT-ACTIVE-783C40?style=flat-square)
+![Access](https://img.shields.io/badge/INFRASTRUCTURE-PRIVATE-343C49?style=flat-square)
+![Project](https://img.shields.io/badge/PROJECT-INDEPENDENT-535B66?style=flat-square)
+
 </div>
 
 <br>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
 ### Development Status
-
-![Status](https://img.shields.io/badge/STATUS-ACTIVE_DEVELOPMENT-783C40?style=flat-square)
 
 Unlicensed Exorcists is currently in active development, with ongoing work across environmental design, gameplay systems and internal development infrastructure.
 
-</td>
-<td width="50%" valign="top">
-
 ### Development Infrastructure
 
-![Access](https://img.shields.io/badge/ACCESS-RESTRICTED-343C49?style=flat-square)
-
 Our source code, proprietary development tools and technical documentation are maintained in private repositories accessible only to authorised contributors.
-
-</td>
-</tr>
-</table>
 
 <br>
 
